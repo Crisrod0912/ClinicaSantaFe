@@ -9,9 +9,9 @@ if (isset($_GET['logout'])) {
 
 if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
     switch ($_SESSION['user']['rol']) {
-        case 1: header('Location: ../Administrativo/inicioAdmin.html'); exit;
-        case 2: header('Location: ../Medicos/inicioMedico.html'); exit;
-        case 3: header('Location: ../Paciente/inicioPaciente.html'); exit;
+        case 1: header('Location: ../Administrativo/InicioAdmin.php'); exit;
+        case 2: header('Location: ../Medicos/InicioMedico.php'); exit;
+        case 3: header('Location: ../Paciente/InicioPaciente.php'); exit;
     }
 }
 ?>
@@ -25,7 +25,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Iniciar Sesion</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/customStyle.css">
     <style>
         .alert {
             margin-bottom: 1rem;
@@ -52,14 +52,12 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
                 <form id="loginForm">
                     <div class="mb-3">
                         <label for="cedula" class="form-label">Cedula</label>
-                        <input type="text" id="cedula" name="cedula" class="form-control"
-                            placeholder="Ingrese su cedula" required>
+                        <input type="text" id="cedula" name="cedula" class="form-control" placeholder="Ingrese su cedula" required>
                     </div>
 
                     <div class="mb-4">
                         <label for="password" class="form-label">Contrasena</label>
-                        <input type="password" id="password" name="password" class="form-control"
-                            placeholder="Ingrese su contrasena" required>
+                        <input type="password" id="password" name="password" class="form-control" placeholder="Ingrese su contrasena" required>
                     </div>
 
                     <div class="text-center mb-4">
@@ -79,6 +77,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
     <script>
         document.getElementById('loginForm').addEventListener('submit', function (e) {
             e.preventDefault();
@@ -91,7 +90,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
             messageContainer.innerHTML = '';
 
             loading.style.display = 'inline-block';
-            btnText.textContent = 'Iniciando sesion...';
+            btnText.textContent = 'Iniciando sesión...';
             loginBtn.disabled = true;
 
             var formData = new FormData(this);
@@ -110,7 +109,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
                     var jsonEnd = text.lastIndexOf('}') + 1;
 
                     if (jsonStart === -1 || jsonEnd === 0) {
-                        throw new Error('No se encontró JSON válido en la respuesta');
+                        throw new Error('No se encontró JSON válido en la respuesta.');
                     }
 
                     var jsonText = text.substring(jsonStart, jsonEnd);
@@ -121,7 +120,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
                     } catch (e) {
                         console.error('Error parsing JSON:', e);
                         console.error('Texto completo:', text);
-                        throw new Error('Respuesta JSON inválida');
+                        throw new Error('Respuesta JSON inválida.');
                     }
                 })
                 .then(function (result) {
@@ -134,7 +133,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
                             window.location.href = result.redirect;
                         }, 1000);
                     } else {
-                        messageContainer.innerHTML = '<div class="alert alert-danger" role="alert">' + (result.message || 'Error de login') + '</div>';
+                        messageContainer.innerHTML = '<div class="alert alert-danger" role="alert">' + (result.message || 'Error de login.') + '</div>';
                     }
                 })
                 .catch(function (error) {
@@ -148,6 +147,7 @@ if (isset($_SESSION['user']) && !isset($_GET['logout'])) {
                 });
         });
     </script>
+
 </body>
 
 </html>
