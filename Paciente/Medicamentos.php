@@ -48,18 +48,15 @@
     <div class="modal fade" id="medicamentoModal" tabindex="-1">
         <div class="modal-dialog modal-lg">
             <div class="modal-content" style="border-radius: 20px; border: none;">
-                <div class="modal-header"
-                    style="background-color: #4B94F2; color: white; border-radius: 20px 20px 0 0; border: none;">
+                <div class="modal-header" style="background-color: #4B94F2; color: white; border-radius: 20px 20px 0 0; border: none;">
                     <h5 class="modal-title" style="font-weight: 500;">Detalles del Medicamento</h5>
                     <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
                 </div>
                 <div class="modal-body" style="padding: 30px; background-color: #f8f9fa;">
                     <div id="medicamentoDetalles"></div>
                 </div>
-                <div class="modal-footer"
-                    style="background-color: #f8f9fa; border: none; border-radius: 0 0 20px 20px; padding: 20px 30px;">
-                    <button type="button" class="btn-register" style="padding: 8px 30px; font-size: 16px;"
-                        data-bs-dismiss="modal">Cerrar</button>
+                <div class="modal-footer" style="background-color: #f8f9fa; border: none; border-radius: 0 0 20px 20px; padding: 20px 30px;">
+                    <button type="button" class="btn-register" style="padding: 8px 30px; font-size: 16px;" data-bs-dismiss="modal">Cerrar</button>
                 </div>
             </div>
         </div>

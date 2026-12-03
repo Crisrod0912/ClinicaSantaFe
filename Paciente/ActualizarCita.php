@@ -1,3 +1,62 @@
+<?php
+$actualizarCita = '
+<h1 class="text-center mb-5">Actualizar Cita</h1>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <label class="form-label fw-bold">Servicio</label>
+        <select class="form-select" id="servicio">
+            <option selected></option>
+        </select>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <label class="form-label fw-bold">Fecha</label>
+        <input type="text" id="fecha" name="fecha" class="form-control date-input" readonly />
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <label class="form-label fw-bold">Hora</label>
+        <select class="form-select" id="hora">
+            <option selected></option>
+            <option value="08:00:00">08:00</option>
+            <option value="09:00:00">09:00</option>
+            <option value="10:00:00">10:00</option>
+            <option value="11:00:00">11:00</option>
+            <option value="14:00:00">14:00</option>
+            <option value="15:00:00">15:00</option>
+            <option value="16:00:00">16:00</option>
+        </select>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col-md-4 mb-3">
+        <label class="form-label fw-bold">Especialidad</label>
+        <select class="form-select" id="especialidad">
+            <option selected></option>
+        </select>
+    </div>
+
+    <div class="col-md-4 mb-4">
+        <label class="form-label fw-bold">Calendario</label>
+        <div class="calendar-simple">
+            <div id="calendario-simple"></div>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12 text-center">
+        <button type="button" class="btn btn-register" id="btnActualizar">Actualizar Cita</button>
+        <button type="button" id="btnCancelar" class="btn btn-secondary">Cancelar</button>
+    </div>
+</div>
+
+<div id="citaResult" class="mt-3"></div>
+';
+?>
+
 <!DOCTYPE html>
 
 <html lang="en">
@@ -8,13 +67,13 @@
     <title>Actualizar Cita</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/customStyle.css" />
 </head>
 
 <body>
     <nav class="navbar navbar-expand-lg navbar-dark">
         <div class="container-fluid">
-            <a href="inicioPaciente.html" class="navbar-brand d-flex align-items-center">
+            <a href="InicioPaciente.php" class="navbar-brand d-flex align-items-center">
                 <div class="logo"></div>
             </a>
             <div class="navbar-nav me-auto">
@@ -32,66 +91,12 @@
     <div class="container mt-5">
         <div class="row justify-content-center">
             <div class="col-md-10">
-                <h1 class="text-center mb-5">Actualizar Cita</h1>
-
-                <div class="row mb-4">
-                    <div class="col-md-4 mb-3">
-                        <label class="form-label fw-bold">Servicio</label>
-                        <select class="form-select" id="servicio">
-                            <option selected></option>
-                        </select>
-                    </div>
-
-                    <div class="col-md-4 mb-3">
-                        <label class="form-label fw-bold">Fecha</label>
-                        <input type="text" id="fecha" name="fecha" class="form-control date-input" readonly />
-                    </div>
-
-                    <div class="col-md-4 mb-3">
-                        <label class="form-label fw-bold">Hora</label>
-                        <select class="form-select" id="hora">
-                            <option selected></option>
-                            <option value="08:00:00">08:00</option>
-                            <option value="09:00:00">09:00</option>
-                            <option value="10:00:00">10:00</option>
-                            <option value="11:00:00">11:00</option>
-                            <option value="14:00:00">14:00</option>
-                            <option value="15:00:00">15:00</option>
-                            <option value="16:00:00">16:00</option>
-                        </select>
-                    </div>
-                </div>
-
-                <div class="row mb-4">
-                    <div class="col-md-4 mb-3">
-                        <label class="form-label fw-bold">Especialidad</label>
-                        <select class="form-select" id="especialidad">
-                            <option selected></option>
-                        </select>
-                    </div>
-
-                    <div class="col-md-4 mb-4">
-                        <label class="form-label fw-bold">Calendario</label>
-                        <div class="calendar-simple">
-                            <div id="calendario-simple"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="row">
-                    <div class="col-12 text-center">
-                        <button type="button" class="btn btn-register" id="btnActualizar">Actualizar Cita</button>
-                        <button type="button" id="btnCancelar" class="btn btn-secondary">Cancelar</button>
-                    </div>
-                </div>
-
-                <div id="citaResult" class="mt-3"></div>
+                <?php echo $actualizarCita?>
             </div>
         </div>
     </div>
 
-    <div id="loadingOverlay"
-        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;">
+    <div id="loadingOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;">
         <div class="d-flex justify-content-center align-items-center h-100">
             <div class="text-white text-center">
                 <i class="fas fa-spinner fa-spin fa-3x mb-3"></i>
