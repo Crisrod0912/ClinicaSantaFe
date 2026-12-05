@@ -1,5 +1,5 @@
 <?php
-$expedienteMedico = '
+$actualizarExpediente = '
 <h1 id="nombreCompleto">Cargando...</h1>
 
 <div class="row">
