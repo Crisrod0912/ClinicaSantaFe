@@ -1,8 +1,11 @@
 <?php
 $editarExpediente = '
 <div class="row">
+
     <div class="col-md-4">
+
         <div class="personal-info-section">
+
             <h3 class="section-title">Información Personal</h3>
 
             <div class="mb-3">
@@ -51,26 +54,34 @@ $editarExpediente = '
                 <label class="form-label">Dirección</label>
                 <input type="text" class="form-control" name="direccion" placeholder="Dirección">
             </div>
+
         </div>
+
     </div>
 
     <div class="col-md-8">
+
         <div class="medical-info-section">
+
             <h3 class="section-title">Información Médica</h3>
 
             <div class="row medical-row">
+
                 <div class="col-md-4">
                     <label class="form-label">Peso (kg)</label>
                     <input type="text" class="form-control" name="peso" placeholder="Peso">
                 </div>
+
                 <div class="col-md-4">
                     <label class="form-label">Altura (cm)</label>
                     <input type="text" class="form-control" name="altura" placeholder="Altura">
                 </div>
+
                 <div class="col-md-4">
                     <label class="form-label">Tipo Sangre</label>
                     <input type="text" class="form-control" name="tipo_sangre" placeholder="Ej: O+, A-, AB+">
                 </div>
+
             </div>
 
             <div class="mb-4">
@@ -96,8 +107,11 @@ $editarExpediente = '
                     <i class="fas fa-times"></i> Cancelar
                 </button>
             </div>
+
         </div>
+
     </div>
+
 </div>
 ';
 ?>
@@ -107,17 +121,23 @@ $editarExpediente = '
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    
     <title>Editar Expediente - Paciente</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/customStyle.css" />
+    <link href="../css/customStyle.css" rel="stylesheet" />
 </head>
 
 <body>
+
     <nav class="navbar navbar-expand-lg navbar-dark">
+
         <div class="container-fluid">
+
             <a href="InicioMedico.php" class="navbar-brand d-flex align-items-center">
                 <div class="logo"></div>
             </a>
+
             <div class="navbar-nav me-auto">
                 <a class="nav-link" href="CitasProgramadas.php">Citas</a>
                 <a class="nav-link active" href="ConsultarExpediente.php">Expediente</a>
@@ -125,15 +145,21 @@ $editarExpediente = '
                 <a class="nav-link" href="Vacunas.php">Vacunas</a>
                 <a class="nav-link" href="Especialidades.php">Especialidades</a>
             </div>
+
             <div class="d-flex align-items-center">
-                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesion</a>
+                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesión</a>
             </div>
+
         </div>
+
     </nav>
 
     <div class="container mt-5">
+
         <div class="row justify-content-center">
+
             <div class="col-md-11">
+
                 <div class="d-flex align-items-center mb-4">
                     <button onclick="window.location.href='ConsultarExpediente.php'"
                         class="btn btn-outline-secondary me-3">
@@ -145,17 +171,23 @@ $editarExpediente = '
                 <form id="formExpediente">
                     <?php echo $editarExpediente?>
                 </form>
+
             </div>
+
         </div>
+
     </div>
 
-    <div id="loadingOverlay" class="position-fixed top-0 start-0 w-100 h-100 d-none"
-        style="background: rgba(0,0,0,0.5); z-index: 9999;">
+    <div id="loadingOverlay" class="position-fixed top-0 start-0 w-100 h-100 d-none" style="background: rgba(0,0,0,0.5); z-index: 9999;">
+
         <div class="d-flex justify-content-center align-items-center h-100">
+
             <div class="spinner-border text-light" role="status">
                 <span class="visually-hidden">Cargando...</span>
             </div>
+
         </div>
+
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>

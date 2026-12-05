@@ -3,7 +3,9 @@ $registro = '
 <h1>Registrarse</h1>
 
 <form id="form-registro">
+
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="cedula" class="form-label fw-bold">Cédula *</label>
             <input type="text" id="cedula" name="cedula" class="form-control" required />
@@ -18,9 +20,11 @@ $registro = '
             <label for="apellidos" class="form-label fw-bold">Apellidos *</label>
             <input type="text" id="apellidos" name="apellidos" class="form-control" required />
         </div>
+
     </div>
 
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="email" class="form-label fw-bold">Correo electrónico *</label>
             <input type="email" id="email" name="email" class="form-control" required />
@@ -35,9 +39,11 @@ $registro = '
             <label for="fecha-nacimiento" class="form-label fw-bold">Fecha Nacimiento</label>
             <input type="date" id="fecha-nacimiento" name="fecha_nacimiento" class="form-control" />
         </div>
+
     </div>
 
     <div class="row mb-4">
+
         <div class="col-md-8 mb-3">
             <label for="direccion" class="form-label fw-bold">Dirección *</label>
             <textarea id="direccion" name="direccion" class="form-control" rows="4" required></textarea>
@@ -60,31 +66,40 @@ $registro = '
                 <option value="divorciado">Divorciado(a)</option>
             </select>
         </div>
+
     </div>
 
     <div class="row mb-4">
+
         <div class="col-md-6 mb-3">
             <label for="password" class="form-label fw-bold">Contraseña *</label>
             <input type="password" id="password" name="password" class="form-control" required />
         </div>
 
+
         <div class="col-md-6 mb-3">
             <label for="confirm-password" class="form-label fw-bold">Verificar Contraseña *</label>
             <input type="password" id="confirm-password" name="confirm_password" class="form-control" required />
         </div>
+        
     </div>
 
     <div class="row">
+
         <div class="col-12 text-center">
             <button type="submit" class="btn btn-register">Registrarse</button>
         </div>
+
     </div>
 
     <div class="row mt-3">
+
         <div class="col-12 text-center">
             <small class="text-muted">Los campos marcados con * son obligatorio.s</small>
         </div>
+        
     </div>
+
 </form>
 ';
 ?>
@@ -96,24 +111,32 @@ $registro = '
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Registrarse</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/customStyle.css" />
+    <link href="../css/customStyle.css" rel="stylesheet" />
 </head>
 
 <body>
+
     <a href="Login.php" class="back-link">&lt; Regresar</a>
 
     <div class="container mt-5">
+
         <div class="row justify-content-center">
+
             <div class="col-md-10">
                 <?php echo $registro?>
             </div>
+
         </div>
+
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
     <script src="../js/scripts.js" defer></script>
+    
 </body>
 
 </html>

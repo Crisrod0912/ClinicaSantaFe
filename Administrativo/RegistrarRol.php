@@ -36,18 +36,24 @@ $registrarRol = '
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Registrar Rol</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/customStyle.css" />
+    <link href="../css/customStyle.css" rel="stylesheet" />
 </head>
 
 <body>
+
     <nav class="navbar navbar-expand-lg navbar-dark">
+
         <div class="container-fluid">
+
             <a href="InicioAdmin.php" class="navbar-brand d-flex align-items-center">
                 <div class="logo"></div>
             </a>
+
             <div class="navbar-nav me-auto">
                 <a class="nav-link" href="Asociacion.php">Médico-Especialidad</a>
                 <a class="nav-link" href="Usuarios.php">Usuarios</a>
@@ -56,18 +62,25 @@ $registrarRol = '
                 <a class="nav-link" href="Medicamentos.php">Medicamentos</a>
                 <a class="nav-link" href="Vacunas.php">Vacunas</a>
             </div>
+
             <div class="d-flex align-items-center">
                 <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesion</a>
             </div>
+
         </div>
+
     </nav>
 
     <div class="container mt-5">
+
         <div class="row justify-content-center">
+
             <div class="col-md-10">
                 <?php echo $registrarRol?>
             </div>
+
         </div>
+        
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>

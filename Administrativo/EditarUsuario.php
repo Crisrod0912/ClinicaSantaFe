@@ -3,7 +3,9 @@ $actualizarUsuario = '
 <h1 class="text-center mb-5">Actualizar Usuario</h1>
 
 <form id="form-registro">
+
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="cedula" class="form-label fw-bold">Cédula</label>
             <input type="text" id="cedula" name="cedula" class="form-control" readonly />
@@ -18,9 +20,11 @@ $actualizarUsuario = '
             <label for="apellidos" class="form-label fw-bold">Apellidos</label>
             <input type="text" id="apellidos" name="apellidos" class="form-control" />
         </div>
+
     </div>
         
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="email" class="form-label fw-bold">Correo electrónico</label>
             <input type="email" id="email" name="email" class="form-control" />
@@ -35,15 +39,16 @@ $actualizarUsuario = '
             <label for="fecha-nacimiento" class="form-label fw-bold">Fecha Nacimiento</label>
             <input type="date" id="fecha-nacimiento" name="fecha_nacimiento" class="form-control" />
         </div>
+
     </div>
         
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="genero" class="form-label fw-bold">Género</label>
             <select id="genero" name="genero" class="form-select">
                 <option value="">-- Selecciona --</option>
             </select>
-
             <label for="estado-civil" class="form-label fw-bold mt-3">Estado Civil</label>
             <select id="estado-civil" name="estado_civil" class="form-select">
                 <option value="">-- Selecciona --</option>
@@ -55,7 +60,6 @@ $actualizarUsuario = '
             <select id="rol" name="rol" class="form-select">
                 <option value="">-- Selecciona --</option>
             </select>
-
             <label for="estado" class="form-label fw-bold mt-3">Estado</label>
             <select id="estado" name="estado" class="form-select">
                 <option value="">-- Selecciona --</option>
@@ -67,21 +71,27 @@ $actualizarUsuario = '
             <input type="password" id="password" name="password" class="form-control" placeholder="Dejar vacío para mantener actual" />
             <small class="form-text text-muted">Solo llenar si desea cambiar la contraseña</small>
         </div>
+
     </div>
 
     <div class="row mb-4">
+
         <div class="col-md-12 mb-3">
             <label for="direccion" class="form-label fw-bold">Dirección</label>
             <textarea id="direccion" name="direccion" class="form-control" rows="4"></textarea>
         </div>
+
     </div>
     
     <div class="row">
+
         <div class="col-12 text-center">
             <button type="submit" class="btn btn-register">Actualizar Usuario</button>
             <a href="Usuarios.php" class="btn btn-secondary ms-2">Cancelar</a>
         </div>
+
     </div>
+
 </form>
 ';
 ?>
@@ -93,18 +103,24 @@ $actualizarUsuario = '
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Actualizar Usuario</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/customStyle.css" />
+    <link href="../css/customStyle.css" rel="stylesheet" />
 </head>
 
 <body>
+
     <nav class="navbar navbar-expand-lg navbar-dark">
+
         <div class="container-fluid">
+
             <a href="InicioAdmin.php" class="navbar-brand d-flex align-items-center">
                 <div class="logo"></div>
             </a>
+
             <div class="navbar-nav me-auto">
                 <a class="nav-link" href="Asociacion.php">Médico-Especialidad</a>
                 <a class="nav-link" href="Usuarios.php">Usuarios</a>
@@ -113,28 +129,38 @@ $actualizarUsuario = '
                 <a class="nav-link" href="Medicamentos.php">Medicamentos</a>
                 <a class="nav-link" href="Vacunas.php">Vacunas</a>
             </div>
+
             <div class="d-flex align-items-center">
-                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesion</a>
+                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesión</a>
             </div>
+
         </div>
+
     </nav>
 
     <div class="container mt-5">
+
         <div class="row justify-content-center">
+
             <div class="col-md-10">
                 <?php echo $actualizarUsuario?>
             </div>
+
         </div>
+
     </div>
 
-    <div id="loadingOverlay"
-        style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;">
+    <div id="loadingOverlay" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999;">
+
         <div class="d-flex justify-content-center align-items-center h-100">
+
             <div class="text-white text-center">
                 <i class="fas fa-spinner fa-spin fa-3x mb-3"></i>
                 <div>Cargando datos...</div>
             </div>
+
         </div>
+
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>

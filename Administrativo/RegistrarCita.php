@@ -3,7 +3,9 @@ $registrarCita = '
 <h1 class="text-center mb-5">Registrar Cita</h1>
 
 <form id="form-registro">
+
     <div class="row mb-4">
+
         <div class="col-md-4 mb-3">
             <label for="cedula-paciente" class="form-label fw-bold">Cédula Paciente</label>
             <input type="text" id="cedula-paciente" name="cedula_paciente" class="form-control" />
@@ -19,7 +21,6 @@ $registrarCita = '
                 <option value="seguimiento">Seguimiento</option>
                 <option value="urgencias">Urgencias</option>
             </select>
-
             <label for="especialidad" class="form-label fw-bold mt-3">Especialidad</label>
             <select id="especialidad" name="especialidad" class="form-select">
                 <option value="">-- Seleccione --</option>
@@ -27,7 +28,6 @@ $registrarCita = '
                 <option value="pediatria">Pediatría</option>
                 <option value="ginecologia">Ginecología</option>
             </select>
-
             <label for="hora" class="form-label fw-bold mt-3">Hora</label>
             <select id="hora" name="hora" class="form-select">
                 <option value="">-- Seleccione --</option>
@@ -47,13 +47,17 @@ $registrarCita = '
             <label class="form-label fw-bold mt-3">Calendario</label>
             <div id="calendario-simple"></div>
         </div>
+
     </div>
 
     <div class="row">
+
         <div class="col-12 text-center">
             <button type="submit" class="btn btn-register">Registrar Cita</button>
         </div>
+
     </div>
+
 </form>
 ';
 ?>
@@ -65,17 +69,23 @@ $registrarCita = '
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+
     <title>Registrar Cita</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="../css/customStyle.css" />
+    <link href="../css/customStyle.css" rel="stylesheet" />
 </head>
 
 <body>
+
     <nav class="navbar navbar-expand-lg navbar-dark">
+
         <div class="container-fluid">
+
             <a href="InicioAdmin.php" class="navbar-brand d-flex align-items-center">
                 <div class="logo"></div>
             </a>
+
             <div class="navbar-nav me-auto">
                 <a class="nav-link" href="Asociacion.php">Médico-Especialidad</a>
                 <a class="nav-link" href="Usuarios.php">Usuarios</a>
@@ -84,18 +94,23 @@ $registrarCita = '
                 <a class="nav-link" href="Medicamentos.php">Medicamentos</a>
                 <a class="nav-link" href="Vacunas.php">Vacunas</a>
             </div>
+
             <div class="d-flex align-items-center">
-                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesion</a>
+                <a href="../router.php?action=logout" class="text-black me-3 text-decoration-none" onclick="return confirm('Esta seguro que desea cerrar sesion?')">Cerrar sesión</a>
             </div>
+
         </div>
+
     </nav>
 
     <div class="container mt-5">
+
         <div class="row justify-content-center">
             <div class="col-md-10">
                 <?php echo $registrarCita?>
             </div>
         </div>
+
     </div>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
