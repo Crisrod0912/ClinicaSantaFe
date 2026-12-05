@@ -17,7 +17,7 @@ class MedicoEspecialidad {
     }
 
     public function registrar($id_medico, $id_especialidad, $id_estado = 1) {
-        try {e
+        try {
             if ($this->existeAsignacion($id_medico, $id_especialidad)) {
                 return false;
             }

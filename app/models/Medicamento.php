@@ -5,7 +5,7 @@ class Medicamento {
     private $db;
 
     public function __construct() {
-        $this-> = Database::connect();
+        $this->db = Database::connect();
     }
 
     public function asignarMedicamento($nombre_completo, $fecha_preescripcion, $tiempo_tratamiento, $indicaciones, $id_medicamento, $id_paciente, $id_estado = 1) {
