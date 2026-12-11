@@ -2,6 +2,7 @@
 require_once 'app/models/Rol.php';
 
 class RolController {
+    
     public function create() {
         try {
             $rol = new Rol();

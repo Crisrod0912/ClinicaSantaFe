@@ -2,6 +2,7 @@
 require_once 'app/models/Vacuna.php';
 
 class VacunaController {
+    
     public function create() {
         try {
             $vacuna = new Vacuna();

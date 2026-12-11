@@ -28,7 +28,7 @@ error_log("Usuario en sesión: " . print_r($_SESSION['user'], true));
 
 <body>
 
-    <?php include("../components/MenuPaciente.php") ?>
+    <?php include("../components/MenuPaciente.php")?>
 
     <div class="container mt-5">
 

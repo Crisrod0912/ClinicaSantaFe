@@ -14,7 +14,7 @@
 
 <body>
 
-    <?php include("../components/MenuMedico.php") ?>
+    <?php include("../components/MenuMedico.php")?>
 
     <div class="container mt-5">
 

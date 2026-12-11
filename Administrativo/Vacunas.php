@@ -14,7 +14,7 @@
 
 <body>
 
-    <?php include("../components/MenuAdmin.php") ?>
+    <?php include("../components/MenuAdmin.php")?>
 
     <div class="container mt-5">
 

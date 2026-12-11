@@ -2,6 +2,7 @@
 require_once 'app/models/Usuario.php';
 
 class UsuarioController {
+    
     public function create() {
         try {
             $usuario = new Usuario();
