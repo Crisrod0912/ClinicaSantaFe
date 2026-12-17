@@ -62,29 +62,60 @@ To run this project locally, you'll need to have the following installed:
 - Update the database connection settings in the configuration file inside `dbb.php` file:
 
    ```php
-   <?php
-    function abrirConexion() {
-        $host = "localhost";
-        $user = "root";
-        $password = "your_password_here";
-        $db = "clinica_santafe";
-        
-        $conn = new mysqli($host,$user, $password,$db);
-    
-        if ($conn->connect_error) {
-            throw new Exception("Error de conexión a la base de datos: " . $conn->connect_error);
-        }
-    
-        $conn->set_charset("utf8mb4");
-    
-        return $conn;
+   class Database {
+      private static $host = 'localhost';
+      private static $dbname = 'santafe';
+      private static $username = 'root';
+      private static $password = 'your_password_here';
+      private static $connection = null;
+
+      public static function connect() {
+          if (self::$connection === null) {
+              try {
+                  error_log("Intentando establecer la conexión a base de datos...");
+
+                  self::$connection = new mysqli(self::$host, self::$username, self::$password, self::$dbname);
+
+                  if (self::$connection->connect_error) {
+                      error_log("Error de conexión MySQL: " . self::$connection->connect_error);
+                      throw new Exception("Error de conexión a base de datos: " . self::$connection->connect_error);
+                  }
+
+                  if (!self::$connection->set_charset("utf8")) {
+                      error_log("Error estableciendo charset UTF-8: " . self::$connection->error);
+                  }
+
+                  error_log("Conexión a base de datos exitosa.");
+
+              } catch (Exception $e) {
+                  error_log("Database connection error: " . $e->getMessage());
+                  throw new Exception("Error de conexión a base de datos: " . $e->getMessage()
+                  );
+              }
+          }
+
+          return self::$connection;
+      }
+
+      public static function testConnection() {
+          try {
+              $conn = self::connect();
+              $result = $conn->query("SELECT 1 as test");
+              if ($result) {
+                  return ['success' => true, 'message' => 'Conexión exitosa'];
+              } else {
+                  return ['success' => false,'message' => 'Error en query de pruebas: ' . $conn->error];
+              }
+          } catch (Exception $e) {
+              return ['success' => false,'message' => 'Error de conexión: ' . $e->getMessage()];
+          }
+      }
     }
 
-    function cerrarConexion($conn) {
-        if ($conn instanceof mysqli) {$conn->close();
-        }
+    if (basename($_SERVER['PHP_SELF']) == 'db.php') {
+        header('Content-Type: application/json');
+        echo json_encode(Database::testConnection());
     }
-    ?>
    ```
 
    Ensure the MySQL credentials and database name match your local setup.
