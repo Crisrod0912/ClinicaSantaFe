@@ -95,7 +95,7 @@ $historialCitas = '
 
             <div class="navbar-nav me-auto">
                 <a class="nav-link" href="HistorialCitas.php">Citas</a>
-                <a class="nav-link" href="Expediente.html">Expediente</a>
+                <a class="nav-link" href="Expediente.php">Expediente</a>
                 <a class="nav-link" href="Medicamentos.php">Medicamentos</a>
                 <a class="nav-link" href="Vacunas.php">Vacunas</a>
             </div>
